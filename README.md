@@ -28,6 +28,8 @@ TripleTen is Kaya’s formal AI and machine learning training. Coursework includ
 - [**Sprint 11 — Titanic Survival Prediction API**](https://github.com/rithmsAI/titanic-ml-project): random-forest classifier with 82.68% accuracy on a single 179-passenger validation split, reproducible EDA, single and batch predictions, 57 automated API/preprocessing/health-probe tests, and Docker health monitoring verified through failure and recovery. The original model and datasets are preserved. The verified serving image with Docker HEALTHCHECK is available on [Docker Hub](https://hub.docker.com/r/rithmsai/titanic-api/tags) as `rithmsai/titanic-api:1.1` and `latest`.
 - The `titanic-ml-project` folder is a Git submodule linked to the dedicated project repository. It keeps one canonical codebase accessible from this portfolio. See [local setup and update instructions](docs/TITANIC_WORKFLOW.md).
 
+- [**Sprint 13 — AWS Diabetes Prediction**](projects/aws-diabetes-prediction/): end-to-end S3, EC2 and IAM cloud training workflow with a reproducible Random Forest script, 74.68% test accuracy on the observed 154-record split, feature importance and successful temporary-lab model upload. Final Codio auto-grader pass was not confirmed.
+
 These are educational projects. Validation scores describe the documented local dataset split, not production performance. The repository URL retains the original TripleTen name.
 
 ## Technical review for prospective partners
