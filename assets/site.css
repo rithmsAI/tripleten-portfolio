@@ -39,3 +39,80 @@ html[data-theme="midnight"]{color-scheme:dark;--paper:#080f17;--ink:#edf5f5;--mu
 
 .theme-switch{display:inline-flex;gap:8px;align-items:center;white-space:nowrap;font:11px "Segoe UI",Arial,sans-serif;color:var(--ink);cursor:pointer}.theme-switch input{appearance:none;-webkit-appearance:none;width:38px;height:22px;margin:0;border-radius:99px;background:#6a858a;border:1px solid var(--line);position:relative;cursor:pointer}.theme-switch input:before{content:"";position:absolute;top:3px;left:3px;width:14px;height:14px;border-radius:50%;background:#fff;transition:transform .18s}.theme-switch input:checked{background:#397d80}.theme-switch input:checked:before{transform:translateX(16px)}.theme-switch input:focus-visible{outline:3px solid var(--copper);outline-offset:4px}html[data-theme="light"] .brand-name b{color:#a95729}html[data-theme="light"] .project-jump{color:#edf5f5}html[data-theme="light"] .project-visual .chart-text{fill:#506474}html[data-theme="light"] .brand-mark{filter:none}html[data-theme="light"] .brand-mark path:first-child,html[data-theme="light"] .brand-mark circle{fill:#103c44}@media(max-width:600px){.theme-switch{font-size:10px}.topbar nav{gap:10px;flex-wrap:wrap}.theme-switch span{display:none}.theme-switch{padding:5px}}
 .brand-lockup{display:flex;align-items:center;gap:12px}.brand-mark{width:40px;height:40px}.brand-name{font:600 21px "Segoe UI",Arial,sans-serif;letter-spacing:-.04em}.parent-credit{display:block;margin-top:9px;font-size:10px}html[data-theme="light"] .brand-mark{background:#103c44;border-radius:9px;padding:4px}@media(max-width:480px){.brand-mark{width:30px;height:30px}.brand-name{font-size:18px}}
+
+/* Duality. Keep chart series and status colours distinct from the architectural palette. */
+@font-face{font-family:Instrument;src:url(InstrumentSerif-Regular.ttf) format("truetype");font-display:swap}
+:root{--font-display:Instrument,Georgia,serif;--paper:#f6f5f1;--ink:#19191a;--muted:#545456;--teal:#343435;--deep:#202022;--line:#cccac4;--wash:#ecebe6;--copper:#894c21;font-family:Manrope,"Segoe UI",Arial,sans-serif}
+html[data-theme=midnight]{--paper:#101011;--ink:#faf9f5;--muted:#c7c6c2;--teal:#e5e2da;--deep:#202022;--line:#414143;--wash:#252527;--glass:#19191b;--copper:#edc59c}
+body,html[data-theme=midnight] body{background:var(--paper);color:var(--ink)}
+body:before{display:none}
+.topbar,.project-visual,.chart-panel,.result-card,.contact-band,.button,.topbar .nav-contact{border-radius:0;box-shadow:none}
+html[data-theme=midnight] :is(.topbar,.project-visual,.chart-panel,.result-card,.contact-band,.topbar .nav-contact){background:#1a1a1c;color:var(--ink);border-color:var(--line)}
+html[data-theme=midnight] .hero h1 em{color:var(--ink);text-shadow:none}
+.button,html[data-theme=midnight] .button{background:var(--ink);border:1px solid var(--ink);color:var(--paper);box-shadow:none}
+.button.secondary,html[data-theme=midnight] .button.secondary{background:var(--paper);color:var(--ink);border-color:var(--muted)}
+.button:hover,html[data-theme=midnight] .button:hover{background:#ded3bf;color:#111;border-color:#ded3bf}
+.portfolio-home .skip{color:#111}
+.gallery{position:relative;isolation:isolate;display:flex;flex-direction:column;min-height:max(680px,100svh);padding:0 5vw;background:#09090a;color:#faf9f5;overflow:hidden}
+.architecture,.gallery:after{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.gallery:after{content:"";z-index:-1;background:linear-gradient(90deg,#060607fa,#060607c9 28%,transparent 66%),linear-gradient(#030305c9,transparent 24%,transparent 63%,#050506f7)}
+.gallery a{color:inherit;text-decoration:none}
+.gallery a:hover,.directory a:hover{text-decoration:underline;text-underline-offset:6px}
+.entrance,.featured,.signature,.doors,.directory{display:flex;align-items:center}
+.entrance,.featured{justify-content:space-between;gap:12px;padding:clamp(18px,3vh,34px) 0}
+.entrance{border-bottom:1px solid #ffffff40}
+.signature{gap:8px;font-size:24px;letter-spacing:-.045em}
+.entrance nav{align-items:center;gap:24px}
+.entrance nav a,.doors a,.featured>span+span,.directory a{font:400 15px/1.4 "Segoe UI",Arial,sans-serif;padding:12px 0}
+.entrance nav .index-link{padding:12px 20px;border:1px solid #ffffff91;background:#09090988}
+.invitation{margin:auto 0;padding:clamp(40px,6vh,92px) 0}
+.plate,.portfolio-home .eyebrow,.portfolio-home .project-kicker{display:block;font:400 12px/1.5 "IBM Plex Mono",Consolas,monospace;text-transform:uppercase;letter-spacing:.13em;margin:0}
+.invitation h1{font:400 clamp(76px,min(8.3vw,14vh),162px)/.96 var(--font-display);letter-spacing:-.035em;margin:26px 0}
+.invitation .intro{font:400 clamp(16px,1.22vw,21px)/1.6 "Segoe UI",Arial,sans-serif;max-width:min(37vw,43ch);margin:0 0 28px;color:#f3f2ee}
+.doors{gap:clamp(15px,3vw,50px);flex-wrap:wrap}
+.gallery .enter{background:#f5f3ee;color:#121214;padding:17px 25px}
+.featured{border-top:1px solid #ffffff50;font:400 clamp(24px,2.25vw,42px)/1.15 var(--font-display)}
+.featured .plate{margin-bottom:10px}
+.featured>span+span{white-space:nowrap}
+.directory{gap:6px 25px;padding:20px 0;flex-wrap:wrap;border-bottom:1px solid var(--line)}
+.directory .theme-switch{font-size:13px;margin-left:auto;min-height:44px}
+.theme-switch input:checked{background:#625846}
+.profile{padding:65px 0 30px;border-top:1px solid var(--line)}
+.profile h2,.portfolio-home .section-heading h2,.portfolio-home section>h2,.portfolio-home #about h2{font:400 clamp(42px,5vw,76px)/1.06 var(--font-display);margin:16px 0;letter-spacing:-.025em}
+.portfolio-home :is(.project-feature,.capability-grid article,.experience-item,.education-list li){background:transparent;box-shadow:none;border:0;border-top:1px solid var(--line);border-radius:0;padding:32px 0;margin:0}
+.portfolio-home .project-feature h3{font:400 clamp(36px,3.6vw,60px)/1.04 var(--font-display);margin:20px 0}
+.portfolio-home .project-feature :is(.caption,.link-arrow,.button),.portfolio-home :is(.item-company,.item-heading span){font-size:14px}
+.portfolio-home .project-feature p,.portfolio-home .item-details{font-size:16px}
+.portfolio-home .project-visual{border-radius:0;box-shadow:none}
+.portfolio-home :focus-visible{outline:3px solid var(--copper);outline-offset:4px}
+.gallery :focus-visible{outline-color:#ffcf88}
+@media(min-width:801px) and (prefers-reduced-motion:no-preference){
+  .architecture{animation:arrival 2.2s ease-out}
+  @keyframes arrival{from{transform:scale(1.035)}}
+}
+@media(max-width:800px){
+  .gallery{min-height:max(810px,100svh);padding:0 6vw}
+  .architecture{top:auto;height:56%;object-position:69% center}
+  .gallery:after{background:linear-gradient(#09090a 44%,transparent 64%,transparent 76%,#070708 93%)}
+  .invitation{margin:0;padding:34px 0 max(250px,32svh)}
+  .invitation h1{font-size:clamp(59px,12vw,86px);margin:17px 0}
+  .invitation .intro{max-width:39ch;margin-bottom:18px;text-shadow:0 1px 5px #000}
+  .featured{margin-top:auto}
+  .signature{font-size:20px;gap:5px}
+  .signature img{width:26px;height:26px}
+  .entrance nav{gap:12px}
+  .entrance nav .index-link,.gallery .enter{padding:13px 14px}
+  .doors a,.entrance nav a,.featured>span+span{font-size:14px}
+  .doors{gap:4px 18px}
+  .doors a:last-child{text-shadow:0 1px 6px #000;background:#09090aab;padding:12px 5px}
+  .directory .theme-switch{margin-left:0}
+}
+@media(max-width:490px){
+  .entrance nav a:first-child{display:none}
+  .invitation h1{font-size:clamp(57px,17vw,78px)}
+  .plate{font-size:10px}
+  .doors{gap:4px 10px}
+  .doors a{font-size:13px}
+  .gallery .enter{padding:15px 12px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
