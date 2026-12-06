@@ -77,7 +77,7 @@ Manual browser checks: invalid transition rationale, investigator assignment, hy
 
 ## Data provenance
 
-All three scenarios, timestamps, service names, log events and metrics were authored as fictional fixtures for this project. They are not employer records, public incident datasets or claims about real systems. `domain.py` is the fixture source; `fixtures.json` is its serialized browser copy. No Modern Habit or Santol code, data or product plans are included.
+All three scenarios, timestamps, service names, log events and metrics were authored as fictional fixtures for this project. They are not employer records, public incident datasets or claims about real systems. `domain.py` is the fixture source; `fixtures.json` is its serialized browser copy. No code, data or product plans from other projects are included.
 
 This is an operational reliability training application, not a security forensic tool or production incident management service. There is no ML model: deterministic workflow rules are appropriate for the small authored dataset. AI-assisted development was used; implemented behavior and limitations are documented and tested.
 
