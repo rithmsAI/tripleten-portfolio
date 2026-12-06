@@ -4,11 +4,8 @@ Enterprise technology, applied machine learning and software engineering portfol
 
 ## Independent projects
 
-- **rithmsAI** is Kaya Robinson’s engineering portfolio brand. The demonstrations below show applied ML, evaluation, API design, testing, and defensive engineering.
+- I’m Kaya Robinson. I use **rithmsAI** to showcase my work in applied machine learning, evaluation, API design, testing, and defensive engineering.
 - **Santol** is an independent project.
-- [**ModernHabit OS**](https://github.com/rithmsAI/modern-habit-os) is an independent software project with its own repository.
-
-- [RithmScope — Market Forecast Lab](projects/market-forecast-lab/): interactive forecasting engineering demonstration using independently generated fictional data, chronological evaluation, uncertainty exploration and cost-sensitive simulations. [Live synthetic dashboard](https://rithmsai.github.io/tripleten-portfolio/projects/market-forecast-lab/). No real market-performance claim; 16 Python and 15 JavaScript tests.
 
 - [TraceBench — AI Evaluation Workbench](projects/tracebench/): React/TypeScript comparison dashboard, validated imports, paired regressions, configurable release gates, reproducible JSON reports and 26 automated tests. [Live demo](https://rithmsai.github.io/tripleten-portfolio/projects/tracebench/).
 - [Incident Response Workbench](projects/incidents/): fictional incident investigation UI, separate local FastAPI/SQLite implementation, 17 Python tests and 22 JavaScript assertions.
